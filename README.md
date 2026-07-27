@@ -46,7 +46,7 @@ The system uses **Blynk IoT platform** to send real-time alerts to a mobile app:
 
 ## 🔌 Circuit Diagram
 
-*(ضعي هنا اسم ملف الصورة الذي رفعته، مثلاً:)*
+
 ![Circuit Diagram](circuit.jpeg)
 
 ---
