@@ -54,7 +54,7 @@ The system uses **Blynk IoT platform** to send real-time alerts to a mobile app:
 
 **Riham Kotb**
 - **GitHub:** [https://github.com/RihamKotb](https://github.com/RihamKotb/)
-- **LinkedIn:** [https://www.linkedin.com/in/riham-kotb-856382334/](https://www.linkedin.com/in/riham-kotb-856382334?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **LinkedIn:** [https://www.linkedin.com/in/riham-kotb-856382334/](https://www.linkedin.com/in/riham-kotb-856382334)
 - **Email:** riham3931@gmail.com
 
 
